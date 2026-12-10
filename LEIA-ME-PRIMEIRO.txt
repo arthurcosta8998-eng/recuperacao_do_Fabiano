@@ -1,0 +1,10 @@
+PROJETO FINANCETEC - RECUPERACAO BDII - RM 23556
+
+1) Abra README.md. Ele explica a ordem de execução e a configuração das conexões.
+2) MySQL: execute primeiro 01_estrutura.sql, depois 02_rotinas_views.sql.
+3) SQL Server: execute primeiro 01_estrutura.sql, depois 02_rotinas_views.sql.
+4) O PHP conecta os dois bancos por PDO. Configure php/.env a partir de php/.env.example.
+5) D1=5: limite R$ 22.500,00 | D2=5: taxa 8% | D3=6: 450.000 registros.
+6) O banco chama-se db_financetec_23556.
+
+Execute a carga pequena antes da massiva. A carga massiva completa os totais para 450.000 clientes e 450.000 transacoes. Nao rode duas vezes.
